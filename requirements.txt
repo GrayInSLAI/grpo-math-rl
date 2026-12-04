@@ -1,0 +1,17 @@
+# Core environment (tested on Python 3.12, CUDA 12.8, NVIDIA H100 80GB)
+torch==2.8.0
+vllm==0.11.0
+verl==0.6.1
+transformers==4.56.2
+accelerate==1.16.0
+peft==0.17.1
+ray==2.60.1
+datasets==5.0.1
+pyarrow==21.0.0
+huggingface-hub==0.36.2
+hydra-core==1.3.8
+omegaconf==2.3.1
+sympy==1.14.0
+numpy==1.26.4
+scipy==1.15.3
+antlr4-python3-runtime==4.9.3

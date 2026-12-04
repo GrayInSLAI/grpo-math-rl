@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.deps/
+data/raw/
+data/processed/
+models/
+outputs/
+*.pt
+*.safetensors
+*.parquet
